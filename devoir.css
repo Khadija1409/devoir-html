@@ -1,0 +1,89 @@
+body{
+   .button1 button:nth-child(1){
+     background-color: red;
+     border:1px solid red;
+     color: white;
+   }
+   .button1 button:nth-child(2){
+    color: red;
+    border: 2px solid rgb(205, 46, 46);
+   }
+   .button{
+    background-color: red;
+   }
+   header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   }
+   .rang{
+    display: flex;
+    gap:1px;
+   }
+   .gauche{
+    padding-right: 270px;
+   }
+   .groupe1 {
+    display: flex;
+    margin-right: 30%;
+    font-size: 15px;
+    
+     }
+     
+   .image1{
+    margin-left: 60%;
+    display: flex;
+    
+    
+    
+   }
+   .cadre1{
+    border: 1px solid rgb(149, 47, 47);
+    
+   }
+.nom{
+  color: brown;
+}
+.cadre2{
+    border: 1px solid rgb(149, 47, 47);
+   }
+   .nom2{
+  color: red;
+   }
+   .cadre3{
+    border: 1px solid rgb(149, 47, 47);
+   }
+   .nom3{
+  color:red;
+    }
+    .formServices{
+      font-size: 30px;
+      text-align: center;
+      margin-top: 20px;
+    }
+  .p1{
+    color:red;
+  }
+   .p2{
+    color: red;
+  }
+  .p3{
+    color: red;
+  }
+  .m1{
+    font-size: 45px;
+  }
+  .m2{
+    font-size: 45px;
+  }
+  .m3{
+    font-size: 45px;
+  }
+  .bandes{
+    display: flex;
+    gap: 20px;
+  }
+  .divbut button{ 
+    background-color: red;
+    
+  }
